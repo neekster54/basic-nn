@@ -1,5 +1,5 @@
 import numpy as np
-from nn_scratch.node import Node
+from nn_scratch.basic.node import Node
 
 class Neurons:
   def __init__(self, nin) -> None:

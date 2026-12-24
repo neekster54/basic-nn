@@ -1,6 +1,6 @@
 import math
 import pytest
-from nn_scratch.node import Node
+from nn_scratch.basic.node import Node
 
 def test_forward_add_and_mul():
     a = Node(2.0)

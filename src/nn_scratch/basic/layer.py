@@ -1,4 +1,4 @@
-from nn_scratch.neuron import Neurons
+from nn_scratch.basic.neuron import Neurons
 
 class Layer:
   def __init__(self, nin, nout) -> None:

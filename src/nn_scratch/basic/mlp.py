@@ -1,4 +1,4 @@
-from nn_scratch.layer import Layer
+from nn_scratch.basic.layer import Layer
 
 class MLP:
   def __init__(self, nin, nouts) -> None:
